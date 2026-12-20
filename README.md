@@ -1,43 +1,26 @@
-# Hi, I'm Nicolai 👋
+# Nicolai (nivobi)
 
-Also known online as **Nivobi**. I'm a developer in Aarhus, Denmark, and I like building things end to end: the idea, the code, the server it runs on, and the update that reaches the people using it. I learn by building: most of these projects started because I wanted to understand how something works. I'm curious about most corners of tech, from web and AI to servers, hardware, IoT and security, and there's always something new I'm learning.
+Developer in Aarhus, Denmark. Most of these projects started because I wanted to know how something worked. A lot of them run on my own server at home.
 
-## 🛠️ Things I've built
+## Projects
 
-- **[NivoTask](https://github.com/nivobi/NivoTask)**: Kanban board with time tracking. Ships as one process with a setup wizard, migrations that run themselves, and self-updates on Windows, Linux and macOS.<br>`.NET 10` `Blazor WASM` `EF Core` `MySQL`
+- [Buzz Party](https://github.com/nivobi/buzz-party): our Buzz! buzzers broke, so phones are the buzzers now. Game picker on the TV, PCSX2 underneath. macOS and Linux. `TypeScript` `Electron` `WebSockets` `PCSX2`
+- [bcm4360-softap](https://github.com/nivobi/bcm4360-softap): Wi-Fi hotspot (AP mode) on a Broadcom BCM4360 under Linux with the closed `wl` driver. Driver patch plus a user-space softap, and a fix for `wl` private ioctls broken since kernel 5.15. `Linux` `Python` `Shell`
+- [NivoTask](https://github.com/nivobi/NivoTask): kanban board with time tracking. Runs as one process with a setup wizard, migrates its own database and updates itself on Windows, Linux and macOS. `.NET 10` `Blazor WASM` `EF Core` `MySQL`
+- WordPress plugins: [WPBK Backup & Migrate](https://github.com/nivobi/nivobi-backup-releases) backs up, restores and moves sites. [Trustpilot Reviews](https://github.com/nivobi/trustpilot-plugin-releases) syncs reviews over OAuth2, and a failed sync leaves the existing reviews alone. `PHP` `React` `MySQL`
+- [Swipe2Job](https://nivobi.com/projects/swipe2job): Tinder for job ads. Ranks ~4,000 listings with local embeddings, and two models compete to predict my latest swipes. `React` `FastAPI` `Ollama` `Docker`
+- [Internet Stability Monitor](https://nivobi.com/projects/internet-stability-monitor): logged 4.1 million modem readings over a month so I could show my ISP the line had a fault. `Python` `Flask` `SQLite` `Docker`
 
-- **[Trustpilot Reviews for WordPress](https://github.com/nivobi/trustpilot-plugin-releases)**: OAuth2 sync that never wipes existing reviews when a run fails, per-product carousels, self-updating via GitHub Releases.<br>`PHP` `WordPress` `React` `MySQL`
+More projects and dev logs on [nivobi.com](https://nivobi.com).
 
-- **Prism**: a Lightroom-style raw photo editor, because I didn't want to pay for Adobe. Built by AI agents from a GitHub project board: 1,100+ commits, tests before code, mutation-verified tests.<br>`Qt6` `SQLite` `Metal/Vulkan`
+## Homelab
 
-- **[Swipe2Job](https://nivobi.com/projects/swipe2job)**: Tinder, but for job ads. Ranks ~4,000 listings with local embeddings, and two models compete on predicting my latest swipes.<br>`React` `FastAPI` `Ollama` `Docker`
+My old gaming PC (Ryzen 7 1700X, 32 GB RAM, RTX 2070 Super, 2× 128 GB SSD, 2× 1 TB HDD) now runs Ubuntu. Everything I host is a Docker container on it: bots, dashboards, Pi-hole, Jellyfin and local AI models on the GPU. I reach it through Cloudflare Tunnels and Tailscale. Write-up: [From Gaming Rig to Dev Rig](https://nivobi.com/blog/homelab).
 
-- **[FootyBot](https://nivobi.com/projects/footybot)**: Discord bot with live football scores as image cards and a World Cup prediction game (16 players, 579 predictions, 36 exact scores called).<br>`TypeScript` `discord.js` `Canvas`
+## Contact
 
-- **[Internet Stability Monitor](https://nivobi.com/projects/internet-stability-monitor)**: logged 4.1 million modem readings over a month to prove a line fault to my ISP.<br>`Python` `Flask` `SQLite` `Docker`
-
-More projects and dev logs on **[nivobi.com](https://nivobi.com)**.
-
-## 🏠 Homelab
-
-An old gaming PC turned Ubuntu server: **Ryzen 7 1700X, 32 GB RAM, RTX 2070 Super, 128 GB SSD + 1 TB HDD**. Everything I run lives there in Docker: bots, dashboards, local AI models on the GPU, Pi-hole and Jellyfin, reachable through Cloudflare Tunnels and Tailscale. The story: [From Gaming Rig to Dev Rig](https://nivobi.com/blog/homelab).
-
-## 💻 Stack
-
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![DaVinci Resolve](https://img.shields.io/badge/DaVinci%20Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white)
-
-## 🎬 Video & photo
-
-I've been editing video since I was about 12, now mostly in DaVinci Resolve and After Effects. On Instagram: [@nivobi.cine](https://instagram.com/nivobi.cine) for sport and cine work, and [@nivobi](https://instagram.com/nivobi) for travel videography and photography.
-
-## 🌐 Find me
-
-[![Portfolio](https://img.shields.io/badge/nivobi.com-000000?style=flat&logo=About.me&logoColor=white)](https://nivobi.com) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nivobi@icloud.com) [![Instagram travel](https://img.shields.io/badge/@nivobi-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/nivobi) [![Instagram cine](https://img.shields.io/badge/@nivobi.cine-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/nivobi.cine)
-
-## 📊 GitHub Stats
+[nivobi.com](https://nivobi.com) · [nivobi@icloud.com](mailto:nivobi@icloud.com)
 
 ![GitHub Stats](https://github-stats-card-chi.vercel.app/api/card)
 
-<sub>Card made by me: [github-stats-card](https://github.com/nivobi/github-stats-card)</sub>
-
+<sub>Stats card is my own: [github-stats-card](https://github.com/nivobi/github-stats-card)</sub>
