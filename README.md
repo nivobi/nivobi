@@ -19,7 +19,7 @@ My old gaming PC (Ryzen 7 1700X, 32 GB RAM, RTX 2070 Super, 2× 128 GB SSD, 2× 
 
 ## Contact
 
-[nivobi.com](https://nivobi.com) · [nivobi@icloud.com](mailto:nivobi@icloud.com)
+Reach me through [nivobi.com](https://nivobi.com).
 
 ![GitHub Stats](https://github-stats-card-chi.vercel.app/api/card)
 
