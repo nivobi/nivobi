@@ -1,6 +1,6 @@
 # Nicolai (nivobi)
 
-Developer in Aarhus, Denmark. Most of these projects started because I wanted to know how something worked. A lot of them run on my own server at home.
+Developer in Aarhus, Denmark. I build whatever idea pops into my head, whether it's a fun project, something useful or an experiment. I like learning a technology end to end, from what it does to why and how it works. A lot of it ends up running on my own server at home.
 
 ## Projects
 
